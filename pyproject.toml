@@ -82,7 +82,7 @@ lint.per-file-ignores."tests/**/*" = [
   "D103",
   "D104",
   "E501", # Ignore line length errors in tests
-  "S101"
+  "S101",
 ]
 lint.isort.known-first-party = [ "dataframe_to_pg", "tests" ]
 
